@@ -4,7 +4,7 @@
 
 ![ランディングページ](https://source.unsplash.com/5fNmWej4tAA/600x150)
 
-## ランディングページ
+## ランディングページ（/lp）
 
 SP: 未完成
 
